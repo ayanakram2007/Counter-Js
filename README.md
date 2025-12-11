@@ -1,0 +1,2 @@
+# Counter-Js
+fully functionality
